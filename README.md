@@ -27,3 +27,9 @@ DNGLab can be found at the DNGLab GitHub page [here](https://github.com/dnglab/d
 
 # NOTES
 - Not tested on Windows or Linux systems, but I guess having the proper executable for given systems should work
+
+## Support
+
+If this is useful to you, you can support the work:
+
+<a href="https://www.buymeacoffee.com/alchemycolor"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=alchemycolor&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" height="40"></a>
